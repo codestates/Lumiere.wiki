@@ -3,10 +3,12 @@
 할말
  -->
  
+# Favicon & Logo
+<img width='20%' src='https://user-images.githubusercontent.com/83930702/143862720-676a0287-ddef-4e81-8a2a-7404fd11167c.png' alt='루미에르 심볼' />
+<img width='50%' src='https://user-images.githubusercontent.com/83930702/143862715-087cd8d7-a5b8-452b-8044-ebc69a47e248.png' alt='루미에르 로고' />
  
  # 🎨 서비스 소개
 
-***
 **Lumiere는 아마추어 신입작가분들의 작품을 전시하고 판매하는 플랫폼 입니다.**
 
 
@@ -32,8 +34,6 @@ Lumiere에서 아래와 같은 서비스를 즐겨보세요!
 ## 배포 링크
 배포 후 업데이트 예정
 
-## Logo /Favicon
-제작 후 업데이트 예정    
 
 ***
 ##  사용한 기술 스택
