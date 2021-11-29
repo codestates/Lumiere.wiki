@@ -16,7 +16,7 @@ Lumiere는 아마추어 신입작가분들의 작품을 전시하고 판매하�
 
 Lumiere에서 자신의 목표를 이루세요!
 
-**Lumiere**에서는 아래와 같은 서비스를 제공하고 있습니다.
+**Lumiere의 서비스**
 - 아마추어와 신입 작가분들의 그림작품을 <strong>전시</strong>하고 <strong>판매</strong>
 - 마음에든 작가분이나 작품을 <strong>찜</strong>하기
 - 내가 마음에 든 그림 <strong>공유</strong>하기
