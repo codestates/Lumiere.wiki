@@ -1,7 +1,7 @@
 <h2><a href="https://github.com/codestates/Lumiere/wiki">Home</a></h2>
 <h2>Team</h2>
   <ul>
-    <li><a href="https://github.com/codestates/Lumiere/wiki/WorkLog">Worklog</a></li>
+    <li><a href="https://github.com/codestates/Lumiere/wiki/WorkLog">Stack</a></li>
     <li><a href="https://github.com/codestates/Lumiere/wiki/Team-Rule">Team Rule</a></li>
   </ul>
 <h2>기획</h2>
