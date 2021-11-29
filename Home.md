@@ -60,7 +60,6 @@ http://www.geutda.site
     <tr>
       <th>이름(깃허브링크)</th>
       <th>Position & Role</th>
-      <th>Stack</th>
     </tr>
   </thead>
   <tbody>
