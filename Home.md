@@ -16,14 +16,13 @@
 
 Lumiere에서 아래와 같은 서비스를 즐겨보세요!
 
-**Lumiere의 서비스**
-## 유저분들
+## Lumiere 서비스 in 유저
 - 아마추어와 신입 작가분들의 그림작품을 <strong>전시</strong>하고 <strong>판매</strong>
 - 마음에든 작가분이나 작품을 <strong>찜</strong>하기
 - 내가 마음에 든 그림 <strong>공유</strong>하기
 - 구입하고 싶은 작품을 장바구니에 담아 두었다가 구매하기
 
-## 작가분들
+## Lumiere 서비스 in 작가
 - Lumiere에 작가 등록후 내 작품 등록 및 판매하기
 
 ## 배포 링크
