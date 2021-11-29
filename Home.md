@@ -15,6 +15,7 @@
 **Lumiere**에서는 아래와 같은 서비스를 제공합니다.
 - 아마추어와 신입 작가분들의 그림작품을 <strong>전시</strong>하고 <strong>판매</strong>
 - 마음에든 작가분이나 작품을 <strong>찜</strong>하기
+- 내가 마음에 든 그림을 <strong>공유</strong>하기
 
 ## 배포 링크
 배포후 업데이트 예정
