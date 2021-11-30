@@ -9,6 +9,6 @@
     <li><a href="https://github.com/codestates/Lumiere/wiki/Prototype">Prototype</a></li>
     <li><a href="https://github.com/codestates/Lumiere/wiki/Requirements">Requirements</a></li>
     <li><a href="https://github.com/codestates/Lumiere/wiki/DB-Schema">DB schema</a></li>
-    <li><a href="https://app.gitbook.com/s/6KizPIKQP1gsP1WgP5Yz/">API</a></li>
+    <li><a href="https://rami-1.gitbook.io/lumiere-api/">API</a></li>
     <li><a href="https://github.com/codestates/Lumiere/wiki/Final-View">Final App View</a></li>
   </ul>
