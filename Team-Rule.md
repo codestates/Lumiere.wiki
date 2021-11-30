@@ -32,9 +32,8 @@
   - Chore : 빌드 부분 혹은 패키지 매니저 수정사항
 
 `Commit 예시`
-> [Action] #[이슈번호] [task title] + [optional message]
-
-> Feat #5321 로그인 기능구현 +[optional message]
+>[Action] task-title optional-message #이슈번호 == 형식
+> [Feat] 로그인기능 소설로그인 #5321 Closed
 
 - PR 
   - 새로운 모듈 설치시 PR message에 반드시 기재
