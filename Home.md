@@ -2,14 +2,13 @@
 
 할말
  -->
-# Favicon & Logo
+# Favicon
+<img width='16%' src='https://user-images.githubusercontent.com/83930702/143972152-84715903-5971-49dc-b782-1a482495b3fc.png' alt='루미에르 심볼' />
 
-<img width='24%' src='https://user-images.githubusercontent.com/83930702/143972152-84715903-5971-49dc-b782-1a482495b3fc.png' alt='루미에르 심볼' />
-<div>
+# Logo
 <img width='30%' src='https://user-images.githubusercontent.com/83930702/143862715-087cd8d7-a5b8-452b-8044-ebc69a47e248.png' alt='루미에르 로고' />
-</div>
  
- # 🎨 서비스 소개
+# 🎨 서비스 소개
 
 **Lumiere는 아마추어 신입작가분들의 작품을 전시하고 판매하는 플랫폼 입니다.**
 
@@ -39,7 +38,7 @@ Lumiere에서 아래와 같은 서비스를 즐겨보세요!
 
 ***
 ##  사용한 기술 스택
-기술 스택 이미지
+<img width='50%' src='https://user-images.githubusercontent.com/83930702/146355305-036d7dda-dc16-43da-b451-616008f2a975.png' alt='루미에르 기술 스택' />
 
 ## 팀원 소개
 <table role="table">
