@@ -7,7 +7,8 @@
 
 # Logo
 <img width='30%' src='https://user-images.githubusercontent.com/83930702/143862715-087cd8d7-a5b8-452b-8044-ebc69a47e248.png' alt='루미에르 로고' />
- 
+
+***
 # 🎨 서비스 소개
 
 **Lumiere는 아마추어 신입작가분들의 작품을 전시하고 판매하는 플랫폼 입니다.**
