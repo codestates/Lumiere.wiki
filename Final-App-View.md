@@ -68,12 +68,24 @@
 </details>
 
 <details>
-<summary> <b> 작품보기 </b>  </summary>
+<summary> <b> 작품 </b>  </summary>
+<br/>
+<blockquote>
+<details>
+<summary> 작품보기 </summary>
 <div markdown="1">
  <img alt="javascript" src="https://user-images.githubusercontent.com/83056347/146762008-2c08c64a-9015-46d9-bfbb-fdde46297393.gif">
 </div>
-<br/>
 </details>
+<details>
+<summary>작품 상세</summary>
+<div markdown="2">
+ <img alt="javascript" src="https://user-images.githubusercontent.com/83056347/146838285-5272e28a-42e4-40cd-b09f-3f0455dda798.gif">
+</div>
+</details>
+</blockquote>
+</details>
+
 
 <details>
 <summary> <b> 관심 목록 </b>  </summary>
