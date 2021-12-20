@@ -61,5 +61,22 @@
 <br/>
 </details>
 
-
+<details>
+<summary> <b> 관심 목록 </b>  </summary>
+<br/>
+<blockquote>
+<details>
+<summary>관심 작품관리</summary>
+<div markdown="1">
+ <img alt="javascript" src="https://user-images.githubusercontent.com/83056347/146766823-9892fbe7-87aa-46d2-85a3-8288a94d3355.gif">
+</div>
+</details>
+<details>
+<summary>관심 작가관리</summary>
+<div markdown="2">
+ <img alt="javascript" src="https://user-images.githubusercontent.com/83056347/146767371-4e03ad3a-0349-4f41-8881-a6543dcf2e0d.gif">
+</div>
+</details>
+</blockquote>
+</details>
 
