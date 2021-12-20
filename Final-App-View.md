@@ -191,4 +191,22 @@
 </blockquote>
 </details>
 
+<details>
+<summary> <b> 작가 관리 </b>  </summary>
+<br/>
+<blockquote>
+<details>
+<summary> 작가등록, 비활성화 </summary>
+<div markdown="1">
+ <img alt="javascript" src="https://user-images.githubusercontent.com/83056347/146811626-2f9757b4-1fe4-4a55-a15a-dc670e094488.gif">
+</div>
+</details>
+<details>
+<summary> 작품등록, 수정</summary>
+<div markdown="2">
+ <img alt="javascript" src="https://user-images.githubusercontent.com/83056347/146812835-7484db62-768d-464a-bdac-66d425c384a7.gif">
+</div>
+</details>
+</blockquote>
+</details>
 
