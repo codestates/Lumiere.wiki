@@ -165,11 +165,10 @@
 <details>
 <summary> <b> 카카오 상담 </b>  </summary>
 <div markdown="1">
- <img alt="javascript" src="https://www.notion.so/5-Minimanimo-Lumiere-be714f610d944924afc7deaee7e63571#0f57300af47b450e82386c43d83d22d9">
+ <img alt="javascript" src="https://www.notion.so/image/https%3A%2F%2Fs3.us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F52209267-3a0c-4a76-804a-b89f30565f7c%2F2021-12-21_02.32.51.gif%3FX-Amz-Algorithm%3DAWS4-HMAC-SHA256%26X-Amz-Content-Sha256%3DUNSIGNED-PAYLOAD%26X-Amz-Credential%3DAKIAT73L2G45EIPT3X45%252F20211220%252Fus-west-2%252Fs3%252Faws4_request%26X-Amz-Date%3D20211220T173454Z%26X-Amz-Expires%3D86400%26X-Amz-Signature%3D32c40546bf2426200ddecbafeac56105a5912feb3b60fbb6c20fc96881cf57ad%26X-Amz-SignedHeaders%3Dhost%26response-content-disposition%3Dfilename%2520%253D%25222021-12-21%25252002.32.51.gif%2522%26x-id%3DGetObject?id=5d811051-f235-40b9-99e6-09c9f5fa6d18&table=block&spaceId=&userId=41fcef54-45c2-42dc-bf0d-78f8d8218875&cache=v2">
 </div>
 <br/>
 </details>
-
 
 # 관리자 App View
 
