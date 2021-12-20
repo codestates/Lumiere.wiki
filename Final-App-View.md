@@ -1,3 +1,5 @@
+
+# 일반 유저 App View
 <details>
 <summary> <b> 로그인 </b>  </summary>
 <br/>
@@ -160,3 +162,5 @@
 </blockquote>
 </details>
 
+
+# Admin 유저 App View
