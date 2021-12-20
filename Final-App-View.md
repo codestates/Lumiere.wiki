@@ -163,4 +163,4 @@
 </details>
 
 
-# Admin 유저 App View
+# 관리자 App View
