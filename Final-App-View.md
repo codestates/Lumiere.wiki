@@ -21,11 +21,23 @@
 
 <details>
 <summary> <b> 회원가입 </b>  </summary>
+<br/>
+<blockquote>
+<details>
+<summary>일반 회원가입</summary>
 <div markdown="1">
  <img alt="javascript" src="https://user-images.githubusercontent.com/83056347/146761716-39643b18-0dd7-426b-88c4-6a36b0177dde.gif">
 </div>
-<br/>
 </details>
+<details>
+<summary>개인정보, 이용약관</summary>
+<div markdown="2">
+ <img alt="javascript" src="https://user-images.githubusercontent.com/83056347/146835974-b1109903-9d94-40da-8627-dcc8317c1dae.gif">
+</div>
+</details>
+</blockquote>
+</details>
+
 
 <details>
 <summary> <b> 랜딩페이지 </b>  </summary>
