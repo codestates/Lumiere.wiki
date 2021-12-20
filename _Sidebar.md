@@ -10,5 +10,5 @@
     <li><a href="https://github.com/codestates/Lumiere/wiki/Requirements">Requirements</a></li>
     <li><a href="https://github.com/codestates/Lumiere/wiki/DB-Schema">DB schema</a></li>
     <li><a href="https://rami-1.gitbook.io/lumiere-api/">API</a></li>
-    <li><a href="https://github.com/codestates/Lumiere/wiki/Final-View">Final App View</a></li>
+    <li><a href="https://github.com/codestates/Lumiere/wiki/Final-App-View">Final App View</a></li>
   </ul>
