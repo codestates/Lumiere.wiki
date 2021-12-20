@@ -80,3 +80,56 @@
 </blockquote>
 </details>
 
+<details>
+<summary> <b> 공유하기 </b>  </summary>
+<br/>
+<blockquote>
+<details>
+<summary>작품 공유 </summary>
+<div markdown="1">
+ <img alt="javascript" src="https://user-images.githubusercontent.com/83056347/146768452-8aea11b2-cebb-43da-90d9-acda4c070559.gif">
+</div>
+</details>
+<details>
+<summary>작가 공유</summary>
+<div markdown="2">
+ <img alt="javascript" src="https://user-images.githubusercontent.com/83056347/146768919-0d1ddda9-e9dc-40d3-900a-2de8b19cf009.gif">
+</div>
+</details>
+</blockquote>
+</details>
+
+<details>
+<summary> <b> 아트쇼핑 </b>  </summary>
+<div markdown="1">
+ <img alt="javascript" src="https://user-images.githubusercontent.com/83056347/146762008-2c08c64a-9015-46d9-bfbb-fdde46297393.gif">
+</div>
+<br/>
+</details>
+
+
+<details>
+<summary> <b> 바로 구매 및 결제 </b>  </summary>
+<br/>
+<blockquote>
+<details>
+<summary>바로 구매 </summary>
+<div markdown="1">
+ <img alt="javascript" src=https://user-images.githubusercontent.com/83056347/146770846-98850a05-8dc5-4dea-98ca-3aea0f5fa184.gif>
+</div>
+</details>
+<details>
+<summary>결제 </summary>
+<div markdown="2">
+ <img alt="javascript" src="https://user-images.githubusercontent.com/83056347/146770874-91b0ea7a-1675-495b-9667-c4c6daeb7443.gif">
+</div>
+</details>
+<details>
+<summary>마이페이지 주문 상세확인 및 취소</summary>
+<div markdown="2">
+ <img alt="javascript" src="https://user-images.githubusercontent.com/83056347/146770897-47d5e6e4-a730-4b9b-a692-cc78b3700b8d.gif">
+</div>
+</details>
+</blockquote>
+</details>
+
