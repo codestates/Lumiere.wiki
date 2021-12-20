@@ -165,7 +165,7 @@
 <details>
 <summary> <b> 카카오 상담 </b>  </summary>
 <div markdown="1">
- <img alt="javascript" src="https://user-images.githubusercontent.com/83056347/146772086-3026c1bf-116a-462d-9f25-a452243dc103.gif">
+ <img alt="javascript" src="https://www.notion.so/5-Minimanimo-Lumiere-be714f610d944924afc7deaee7e63571#0f57300af47b450e82386c43d83d22d9">
 </div>
 <br/>
 </details>
