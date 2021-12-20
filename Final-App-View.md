@@ -185,7 +185,7 @@
 <details>
 <summary> 결제/배송 관리</summary>
 <div markdown="2">
- <img alt="javascript" src="https://user-images.githubusercontent.com/83056347/146780244-1aedb83f-68ac-4961-8f43-9c769b5213ef.gif">
+ <img alt="javascript" src="https://user-images.githubusercontent.com/83056347/146809913-3e267a6d-92c1-4f88-9389-03783313efb7.gif">
 </div>
 </details>
 </blockquote>
