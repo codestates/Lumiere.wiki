@@ -102,7 +102,7 @@
 <details>
 <summary> <b> 아트쇼핑 </b>  </summary>
 <div markdown="1">
- <img alt="javascript" src="https://user-images.githubusercontent.com/83056347/146762008-2c08c64a-9015-46d9-bfbb-fdde46297393.gif">
+ <img alt="javascript" src="https://user-images.githubusercontent.com/83056347/146772086-3026c1bf-116a-462d-9f25-a452243dc103.gif">
 </div>
 <br/>
 </details>
@@ -128,6 +128,33 @@
 <summary>마이페이지 주문 상세확인 및 취소</summary>
 <div markdown="2">
  <img alt="javascript" src="https://user-images.githubusercontent.com/83056347/146770897-47d5e6e4-a730-4b9b-a692-cc78b3700b8d.gif">
+</div>
+</details>
+</blockquote>
+</details>
+
+<details>
+<summary> <b> 작가 </b>  </summary>
+<div markdown="1">
+ <img alt="javascript" src="https://user-images.githubusercontent.com/83056347/146773768-54796425-8629-4b29-95b7-8490892a07d6.gif">
+</div>
+<br/>
+</details>
+
+<details>
+<summary> <b> 회원정보 관리 </b>  </summary>
+<br/>
+<blockquote>
+<details>
+<summary> 비밀번호 변경 </summary>
+<div markdown="1">
+ <img alt="javascript" src="https://user-images.githubusercontent.com/83056347/146774341-6a741e6e-f776-4b89-94ae-2e1df522d37f.gif">
+</div>
+</details>
+<details>
+<summary> 회원탈퇴</summary>
+<div markdown="2">
+ <img alt="javascript" src="https://user-images.githubusercontent.com/83056347/146780244-1aedb83f-68ac-4961-8f43-9c769b5213ef.gif">
 </div>
 </details>
 </blockquote>
