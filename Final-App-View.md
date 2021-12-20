@@ -162,5 +162,34 @@
 </blockquote>
 </details>
 
+<details>
+<summary> <b> 카카오 상담 </b>  </summary>
+<div markdown="1">
+ <img alt="javascript" src="https://user-images.githubusercontent.com/83056347/146772086-3026c1bf-116a-462d-9f25-a452243dc103.gif">
+</div>
+<br/>
+</details>
+
 
 # 관리자 App View
+
+<details>
+<summary> <b> 결제/배송 관리 </b>  </summary>
+<br/>
+<blockquote>
+<details>
+<summary> 로그인 </summary>
+<div markdown="1">
+ <img alt="javascript" src="https://user-images.githubusercontent.com/83056347/146807161-03b686d2-b3b7-41a9-bbac-b498df0e350b.gif">
+</div>
+</details>
+<details>
+<summary> 결제/배송 관리</summary>
+<div markdown="2">
+ <img alt="javascript" src="https://user-images.githubusercontent.com/83056347/146780244-1aedb83f-68ac-4961-8f43-9c769b5213ef.gif">
+</div>
+</details>
+</blockquote>
+</details>
+
+
