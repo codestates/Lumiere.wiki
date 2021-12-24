@@ -6,7 +6,7 @@
   </ul>
 <h2>기획</h2>
   <ul>
-    <li><a href="https://github.com/codestates/Lumiere/wiki/Proposal">Proposal</a></li>
+    <li><a href="https://www.figma.com/file/fbGx198bZhva1FjoZgPdfn/%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85?node-id=0%3A1">Proposal</a></li>
     <li><a href="https://github.com/codestates/Lumiere/wiki/Prototype">Prototype</a></li>
     <li><a href="https://github.com/codestates/Lumiere/wiki/Requirements">Requirements</a></li>
     <li><a href="https://github.com/codestates/Lumiere/wiki/DB-Schema">DB schema</a></li>
